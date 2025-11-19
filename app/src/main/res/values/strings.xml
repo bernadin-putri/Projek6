@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">Projek6</string>
+    <string-array name="category_list">
+        <item>School</item>
+        <item>Office</item>
+        <item>Home</item>
+        <item>Personal</item>
+    </string-array>
 </resources>
